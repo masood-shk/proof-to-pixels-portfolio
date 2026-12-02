@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep factual portfolio data in a browser-safe shared module and reuse sections across content routes to prevent inconsistent claims.
+- Use route-based navigation and individual project case-study routes so each view can be linked directly.
+- Store app media as CDN asset pointers and keep interaction styling and motion in the global design system.
