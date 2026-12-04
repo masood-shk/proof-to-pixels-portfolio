@@ -260,27 +260,69 @@
 .hero-artwork {
   position: absolute;
   z-index: 1;
-  width: 510px;
-  height: 510px;
-  right: 45px;
-  top: 127px;
+  width: min(460px, calc((100vw - 1023px) / 0.75));
+  aspect-ratio: 4 / 5;
+  right: 56px;
+  top: 34px;
   transform: translate(var(--pointer-x, 0px), var(--pointer-y, 0px));
   transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .hero-artwork img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  mix-blend-mode: multiply;
+  object-fit: cover;
+  object-position: 50% 40%;
   animation: float-art 8s ease-in-out infinite;
+  -webkit-mask-image:
+    radial-gradient(ellipse 92% 88% at 50% 46%, #000 52%, transparent 100%),
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.35) 9%,
+      #000 24%,
+      #000 73%,
+      rgba(0, 0, 0, 0.35) 91%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 4%,
+      #000 13%,
+      #000 71%,
+      rgba(0, 0, 0, 0.4) 89%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 92% 88% at 50% 46%, #000 52%, transparent 100%),
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.35) 9%,
+      #000 24%,
+      #000 73%,
+      rgba(0, 0, 0, 0.35) 91%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.6) 4%,
+      #000 13%,
+      #000 71%,
+      rgba(0, 0, 0, 0.4) 89%,
+      transparent 100%
+    );
+  mask-composite: intersect;
 }
 .artwork-caption {
   display: flex;
   align-items: center;
   gap: 10px;
   position: absolute;
-  right: 12px;
-  bottom: 5px;
+  right: 4px;
+  bottom: -2px;
   font-size: 8px;
   letter-spacing: 1.3px;
   color: var(--muted-foreground);
@@ -1175,9 +1217,8 @@
     min-height: 775px;
   }
   .hero-artwork {
-    width: 580px;
-    height: 580px;
-    top: 115px;
+    width: min(390px, calc((100vw - 976px) / 1.5));
+    top: 130px;
   }
   .hero-intro {
     margin-top: 35px;
@@ -1199,10 +1240,9 @@
     font-size: 155px;
   }
   .hero-artwork {
-    width: 440px;
-    height: 440px;
-    right: 10px;
-    top: 130px;
+    width: min(340px, calc((100vw - 842px) / 0.75));
+    right: 40px;
+    top: 120px;
   }
   .hero-bottom {
     left: 40px;
@@ -1227,6 +1267,21 @@
     font-size: 50px;
   }
 }
+@media (max-width: 1000px) {
+  .hero {
+    min-height: 760px;
+  }
+  .hero-intro {
+    width: 46%;
+    margin-top: 20px;
+  }
+  .hero-artwork {
+    width: 320px;
+    top: 271px;
+    left: auto;
+    right: 40px;
+  }
+}
 @media (max-width: 800px) {
   .site-header {
     height: 80px;
@@ -1244,7 +1299,7 @@
   }
   .hero {
     padding: 32px 26px 0;
-    min-height: 650px;
+    min-height: 720px;
   }
   .hero-name {
     font-size: 118px;
@@ -1258,13 +1313,14 @@
     font-size: 9px;
   }
   .hero-artwork {
-    width: 350px;
-    height: 350px;
-    top: 150px;
-    right: 0;
+    width: 320px;
+    top: 227px;
+    left: auto;
+    right: 26px;
   }
   .hero-intro {
-    margin-top: 58px;
+    width: 46%;
+    margin-top: 20px;
   }
   .hero-intro p {
     font-size: 20px;
@@ -1431,10 +1487,10 @@
     margin-top: 27px;
   }
   .hero-artwork {
-    width: 300px;
-    height: 300px;
-    top: 156px;
-    right: calc(50% - 150px);
+    width: 220px;
+    top: 170px;
+    left: auto;
+    right: calc(50% - 110px);
   }
   .artwork-caption {
     right: 10px;
@@ -1442,7 +1498,7 @@
     font-size: 6px;
   }
   .hero-intro {
-    margin-top: 285px;
+    margin-top: 330px;
     width: 100%;
   }
   .role-line {

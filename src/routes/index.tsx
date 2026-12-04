@@ -10,7 +10,7 @@ import {
   ContactSection,
 } from "@/components/portfolio/sections";
 import { portfolioHead } from "@/lib/portfolio-data";
-import knot from "@/assets/computational-knot.png.asset.json";
+import heroPortrait from "@/assets/masood-hero-portrait.webp.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -67,8 +67,8 @@ function Index() {
         </h1>
         <div className="hero-artwork" ref={artwork}>
           <img
-            src={knot.url}
-            alt="Sculptural silver knot with soft lavender reflections"
+            src={heroPortrait.url}
+            alt="Portrait of Masood Shaik, Generative AI and Machine Learning Engineer"
             fetchPriority="high"
           />
           <span className="artwork-caption">
