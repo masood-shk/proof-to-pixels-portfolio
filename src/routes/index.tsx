@@ -69,6 +69,7 @@ function Index() {
             alt="Portrait of Masood Shaik, Generative AI and Machine Learning Engineer"
             fetchPriority="high"
           />
+          <img className="portrait-dots" src="/masood-portrait.webp" alt="" aria-hidden="true" />
           <span className="artwork-caption">
             <span className="cross-mark">+</span> COMPLEX IDEAS. CONNECTED.
           </span>
