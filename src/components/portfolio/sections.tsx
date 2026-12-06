@@ -12,7 +12,6 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { projects, skillGroups, type SkillCategory } from "@/lib/portfolio-data";
-import cv from "@/assets/masood-cv.pdf.asset.json";
 
 export function ProjectVisual({ kind }: { kind: string }) {
   return (
@@ -282,7 +281,7 @@ export function AboutSection() {
             </span>
           </div>
           <Button variant="quiet" asChild>
-            <a href={cv.url} download="Masood-CV.pdf" target="_blank" rel="noreferrer">
+            <a href={"/masood-cv.pdf"} download="Masood-CV.pdf" target="_blank" rel="noreferrer">
               Download my CV <Download />
             </a>
           </Button>

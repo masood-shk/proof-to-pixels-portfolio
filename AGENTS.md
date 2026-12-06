@@ -32,4 +32,5 @@ use the editor.
 ## Portfolio architecture
 - Keep factual portfolio data in a browser-safe shared module and reuse sections across content routes to prevent inconsistent claims.
 - Use route-based navigation and individual project case-study routes so each view can be linked directly.
-- Store app media as CDN asset pointers and keep interaction styling and motion in the global design system.
+- Store app media in public/ (see rule below) and keep interaction styling and motion in the global design system.
+- Serve site media (portrait, CV) from public/ with root paths, not CDN asset pointers: the site is also hosted outside Lovable (masood.in), where /__l5e/ asset URLs don't exist.

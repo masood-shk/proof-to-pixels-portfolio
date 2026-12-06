@@ -10,8 +10,6 @@ import {
   ContactSection,
 } from "@/components/portfolio/sections";
 import { portfolioHead } from "@/lib/portfolio-data";
-import heroPortrait from "@/assets/masood-hero-portrait.webp.asset.json";
-import masoodPortrait from "@/assets/masood-portrait.webp.asset.json";
 export const Route = createFileRoute("/")({
   head: () =>
     portfolioHead(
@@ -67,7 +65,7 @@ function Index() {
         </h1>
         <div className="hero-artwork" ref={artwork}>
           <img
-            src={masoodPortrait.url}
+            src="/masood-portrait.webp"
             alt="Portrait of Masood Shaik, Generative AI and Machine Learning Engineer"
             fetchPriority="high"
           />
